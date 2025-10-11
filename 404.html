@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sai Nikhitha Chowdary Manne — Backend Software Engineer (Java)</title>
+
+    <!-- Fonts: Inter (body), Poppins (headings/UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Styles + Icons -->
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="logo"> Sai Nikhitha Chowdary <span>Manne</span> </a>
+
+      <i class="bx bx-menu" id="menu-icon" aria-label="Open menu"></i>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+      </nav>
+    </header>
+
+    <section class="home" id="home">
+      <div class="home-content">
+        <h1>Hi, It's <span>Nikhitha</span></h1>
+        <h3>I'm a <span>Software Engineer</span></h3>
+
+        <div class="social-icons">
+          <a href="https://github.com/nikhithamanne" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/nikhitha-manne-b1698a214/" 
+             target="_blank" rel="noopener" aria-label="LinkedIn Profile">
+             <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="btn-group">
+          <a href="#contact" class="btn">Hire</a>
+          <!-- Resume PDF opens in a new tab -->
+          <a
+            href="Nikhitha_Junior Software Engineer- Advisory.pdf"
+            class="btn"
+            target="_blank"
+            rel="noopener"
+            aria-label="Open resume PDF in a new tab"
+          >
+            Resume
+          </a>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <img src="image1.jpg" alt="Profile image" />
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="image.jpg" alt="Profile image" />
+      </div>
+
+      <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <p>
+          Graduate software engineer specializing in backend development with Java.
+          I design and build RESTful APIs with Spring Boot, secure data layers with
+          JPA/Hibernate on PostgreSQL/MySQL, and containerize services with Docker.
+          I’m comfortable with testing (JUnit/Mockito), CI/CD, and fundamentals like
+          concurrency and performance. Currently seeking internship or entry-level
+          roles focused on backend/Java engineering.
+        </p>
+        <a href="#projects" class="btn">Read More</a>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <h2 class="heading">Expertise</h2>
+
+      <div class="services-container">
+        <div class="service-box">
+          <div class="service-info">
+            <i class="bx bxl-figma" aria-hidden="true"></i>
+            <h4>Backend Development (Java)</h4>
+            <p>
+              I design and build RESTful APIs with Java (17) and Spring Boot.
+              I model data with JPA/Hibernate on PostgreSQL/MySQL, write
+              unit/integration tests with JUnit/Mockito,
+              and containerize services with Docker for reliable deployments.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="service-info">
+            <i class="bx bx-code" aria-hidden="true"></i>
+            <h4>Software Engineering & System Design</h4>
+            <p>
+              I apply clean architecture, OOP, and design patterns to ship maintainable services.
+              Comfortable with concurrency, profiling, and performance tuning.
+              I use Git/GitHub, CI/CD (GitHub Actions), logging/metrics, and clear documentation.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="service-info">
+            <i class="bx bx-bug" aria-hidden="true"></i>
+            <h4>Software QA Automation & Testing</h4>
+            <p>
+              I create automated test suites for APIs and web apps using JUnit, Mockito,
+              and Selenium/WebDriver (plus REST Assured for API tests).
+              I write test plans, measure coverage, and run pipelines in CI
+              to keep releases stable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2 class="heading">Projects</h2>
+
+      <div class="projects-box">
+        <div class="project-card">
+          <img src="project1.png" alt="Project 1" />
+          <h3>Distributed E-Commerce Backend System using Spring Boot Microservices and REST APIs</h3>
+          <p>
+            A full-fledged microservices-based e-commerce backend built 
+            using Spring Boot, implementing RESTful APIs for user, inventory, and order 
+            services with individual databases and service isolation.
+          </p>
+          <div class="btn">Review Project</div>
+        </div>
+
+        <div class="project-card">
+          <img src="project2.png" alt="Project 2" />
+          <h3>End-to-End Selenium Test Automation Framework for E-Commerce Web Application</h3>
+          <p>
+            A modular, scalable test automation framework developed 
+            using Java, Selenium, TestNG, and Maven, focused on validating 
+            critical user flows such as login, product search, cart, and checkout.
+          </p>
+          <div class="btn">Review Project</div>
+        </div>
+
+        <div class="project-card">
+          <img src="project3.png" alt="Project 3" />
+          <h3>Enterprise API Integration Hub using MuleSoft with Java Backend and Salesforce CRM</h3>
+          <p>
+            A real-world API integration solution built 
+            on MuleSoft Anypoint Platform to orchestrate data flow between a Java-based REST API, 
+            a Salesforce CRM instance, and an external data source.
+          </p>
+          <div class="btn">Review Project</div>
+        </div>
+
+        <div class="project-card">
+          <img src="project4.png" alt="Project 4" />
+          <h3>Enterprise Banking Integration Platform</h3>
+          <p>
+            Developed a secure enterprise platform integrating core banking 
+            systems and third-party financial APIs using Spring Boot and 
+            MuleSoft for seamless data exchange and transaction processing.
+          </p>
+          <div class="btn">Review Project</div>
+        </div>
+
+        <div class="project-card">
+          <img src="project5.png" alt="Project 5" />
+          <h3>Advanced Smoke Detector with WhatsApp Integration</h3>
+          <p>
+            Developed an IoT-based smoke detection system that sends instant 
+            WhatsApp alerts to users using sensors, microcontrollers, 
+            and cloud-based message APIs for real-time fire safety monitoring.
+          </p>
+          <div class="btn">Review Project</div>
+        </div>
+
+        <div class="project-card">
+          <img src="project6.png" alt="Project 6" />
+          <h3>Fake News Detector using NLP and Text Vectoring </h3>
+          <p>
+            Engineered an NLP pipeline with text normalization 
+            and word embeddings to detect fake news.
+            Deployed a lightweight model with real-time 
+            inference and explainable feature weights for 
+            transparent predictions.
+          </p>
+          <div class="btn">Review Project</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== EDUCATION ====== -->
+    <section class="education" id="education">
+      <h2 class="heading">Education</h2>
+
+      <div class="edu-container">
+        <article class="edu-card">
+          <div class="edu-icon"><i class="bx bxs-graduation" aria-hidden="true"></i></div>
+          <div class="edu-content">
+            <h3 class="edu-degree">M.S. in Computer Science</h3>
+            <p class="edu-school">University of the Pacific • Stockton, CA</p>
+            <p class="edu-dates">Aug 2024 — Dec 2025</p>
+            <ul class="edu-highlights">
+              <li>GPA: 3.97/4.0</li>
+              <li>Coursework: Advanced Data Analytics, Web Application Development,
+Database Systems & Management, Software Project Management, Algorithms</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="edu-card">
+          <div class="edu-icon"><i class="bx bxs-graduation" aria-hidden="true"></i></div>
+          <div class="edu-content">
+            <h3 class="edu-degree">B.Tech in Computer Science</h3>
+            <p class="edu-school">B V Raju Institute of Technology • Hyderabad, India</p>
+            <p class="edu-dates">2020 — 2024</p>
+            <ul class="edu-highlights">
+              <li>GPA: 3.6/4.0</li>
+              <li>Coursework: Object Oriented programming with Java, Computational thinking, Computer Networks, Operating Systems, Cloud Computing</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- ====== /EDUCATION ====== -->
+
+    <section class="certifications" id="certifications">
+      <h2 class="heading">Certifications</h2>
+
+      <div class="certs-container">
+        <article class="cert-card">
+          <i class="bx bxs-badge-check" aria-hidden="true"></i>
+          <div class="cert-main">
+            <h4>IBM Java Developer Professional Certificate</h4>
+            <p class="issuer">IBM • 2025</p>
+            <a class="cert-link" href="#" target="_blank" rel="noopener">Verify credential</a>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <i class="bx bxs-badge-check" aria-hidden="true"></i>
+          <div class="cert-main">
+            <h4>Software Testing and Automation Specialization</h4>
+            <p class="issuer">University of Minnesota • 2025</p>
+            <a class="cert-link" href="#" target="_blank" rel="noopener">Verify credential</a>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <i class="bx bxs-badge-check" aria-hidden="true"></i>
+          <div class="cert-main">
+            <h4>ISTQB® Certified Tester – Foundation Level</h4>
+            <p class="issuer">ISTQB • 2023</p>
+            <a class="cert-link" href="#" target="_blank" rel="noopener">Verify credential</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="social-icons">
+        <a href="https://github.com/nikhithamanne" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/nikhitha-manne-b1698a214/" 
+           target="_blank" rel="noopener" aria-label="LinkedIn Profile">
+           <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+        </a>
+        
+      </div>
+
+      <ul class="list">
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#services">Expertise</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        
+      </ul>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
